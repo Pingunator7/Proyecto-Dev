@@ -1,0 +1,112 @@
+ <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UML SYSTEM - Desarrollo de Software</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">UML SYSTEM</div>
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#enfoques">Enfoques</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        <div class="social-icons">
+            <a href="#" title="Twitter"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+    </nav>
+
+    <header id="inicio" class="hero uml-bg">
+        <h1>Transformamos tus ideas en código</h1>
+        <p>Somos UML SYSTEM, un equipo de desarrollo enfocado en crear soluciones tecnológicas eficientes, desde aplicaciones web hasta sistemas IoT avanzados.</p>
+        <a href="#contacto" class="btn-primary">Presupuestar mi Proyecto</a>
+    </header>
+
+    <section id="enfoques" class="section">
+        <h2>¿En qué nos especializamos?</h2>
+        <div class="grid-container">
+            <div class="card enfoque-card">
+                <h3>💻 Desarrollo de Sistemas a Medida</h3>
+                <p>Creamos software robusto con lenguajes de alto nivel para procesamientos complejos, automatización y herramientas empresariales de alto rendimiento.</p>
+            </div>
+            <div class="card enfoque-card">
+                <h3>🌐 Internet de las Cosas (IoT)</h3>
+                <p>Integramos hardware y software usando microcontroladores como ESP32 y sensores para automatizar, controlar y monitorear procesos en tiempo real.</p>
+            </div>
+            <div class="card enfoque-card">
+                <h3>📱 Aplicaciones Web y Móviles</h3>
+                <p>Construimos plataformas modernas, progresivas (PWA) e interactivas, asegurando tiempos de respuesta rápidos y la mejor experiencia para el usuario.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="proyectos" class="section bg-light">
+        <h2>Proyectos Realizados</h2>
+        <div class="grid-container">
+            
+            <div class="card project-card">
+                <h3>Tulio AI – Asistente Virtual Inteligente</h3>
+                <p class="project-year">Lanzamiento: 2024</p>
+                <p>Widget de chatbot inteligente personalizable con avatar 3D animado (SVG) y conversión de texto a voz. Diseñado para integrarse fácilmente mediante una arquitectura flexible, mejorando la interacción y asistencia en plataformas educativas, empresas y comercio electrónico.</p>
+            </div>
+
+            <div class="card project-card">
+                <h3>Portón ESP32 – Control de Acceso IoT</h3>
+                <p class="project-year">Lanzamiento: 2025</p>
+                <p>Plataforma integral para el monitoreo remoto de portones eléctricos. Utiliza un microcontrolador ESP32 (C++), backend en Node.js y una aplicación web progresiva (React). Ofrece tiempos de respuesta menores a 500ms y comunicación en tiempo real mediante WebSockets.</p>
+            </div>
+
+            <div class="card project-card">
+                <h3>AquaVisor – Monitoreo Hídrico IoT</h3>
+                <p class="project-year">Lanzamiento: 2026</p>
+                <p>Nuestro producto estrella. Una plataforma avanzada para el monitoreo inteligente de recursos hídricos en tiempo real. Mediante sensores de flujo conectados a dispositivos ESP32, detecta anomalías y optimiza la gestión del agua con un alto impacto ambiental y social.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contacto" class="section">
+        <h2>Contáctanos para presupuestar tu proyecto</h2>
+        <p style="margin-bottom: 30px; color: #555;">Cuéntanos qué necesitas y nuestro equipo se pondrá en contacto contigo con una propuesta a medida.</p>
+        
+        <form id="form-presupuesto" class="contact-form">
+            <input type="email" id="email-cliente" placeholder="Tu correo electrónico (Ej: usuario@correo.com)" required>
+            <textarea id="descripcion-proyecto" placeholder="Describe brevemente de qué trata tu proyecto o idea..." rows="5" required></textarea>
+            <button type="submit" class="btn-primary">Enviar Solicitud</button>
+        </form>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <h2>UML SYSTEM</h2>
+                <p>Impulsando el futuro digital con soluciones a medida.</p>
+            </div>
+            <div class="team-info">
+                <h3>¿Quiénes somos?</h3>
+                <p>Somos un equipo de desarrolladores apasionados por la tecnología, el hardware y el software.</p>
+                <p>Ubicación: <strong>Norte de Nicaragua</strong>.</p>
+            </div>
+            <div class="contact-info">
+                <h3>Contacto Directo</h3>
+                <p>Email: UMLsystem@gmail.com</p>
+                <p>Teléfono: +505 8782 6755</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 UML SYSTEM. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
